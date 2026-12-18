@@ -22,7 +22,7 @@
    "language": "Python",
    "stars": 0,
    "forks": 0,
-   "pushed_at": "2026-12-16T15:26:56Z",
+   "pushed_at": "2026-12-17T11:00:35Z",
    "fork": false
   },
   "CancerPrediction-LogisticRegression": {
@@ -60,7 +60,7 @@
   "journey-resilience-agent": {
    "description": "Live transfer-risk monitoring for German rail journeys \u2014 LangGraph agent + LightGBM quantile model on the DB Timetables API",
    "language": "HTML",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed_at": "2026-08-26T21:08:53Z",
    "fork": false
@@ -76,7 +76,7 @@
   "low-altitude-aerial-detection": {
    "description": "Low-altitude (3\u20139m) aerial object detection using custom-annotated drone footage and YOLOv8.  Built as part of THI \u00d7 Fraunhofer IVI \u00d7 THD collaboration. Dataset creation, fine-tuning & evaluation pipeline.",
    "language": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed_at": "2026-06-28T18:06:27Z",
    "fork": false
@@ -92,7 +92,7 @@
   "ppe-helmet-detection": {
    "description": "Real-time safety helmet detection using YOLOv8 and computer vision. Detects helmet/no-helmet violations on construction sites. TH Deggendorf ML/DL Case Study SS26",
    "language": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed_at": "2026-06-30T23:14:47Z",
    "fork": false
@@ -116,7 +116,7 @@
   "smart-water-meter-monitoring-system": {
    "description": "Industrial internship project: Tkinter-based smart water meter monitoring and data processing system built with Python, JSON pipelines, and real-time data tracking.",
    "language": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed_at": "2026-05-29T12:07:56Z",
    "fork": false
@@ -124,7 +124,7 @@
   "space-shooter-spi": {
    "description": "Distributed 2-player Space Shooter game running on two Raspberry Pi 1 nodes communicating via SPI protocol. Pi A (Master) handles game engine, display and Player 1 input. Pi B (Slave) handles Player 2 input only. Built for THD Case Study Edge Device Architecture course",
    "language": "Python",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "pushed_at": "2026-06-01T09:47:59Z",
    "fork": false

@@ -1,7 +1,7 @@
 {
  "user": "BUAksakal",
  "source": "scrape",
- "fetched_at": "2026-12-17T11:00:31Z",
+ "fetched_at": "2026-12-18T10:37:10Z",
  "total": 581,
  "days": [
   {
@@ -1848,6 +1848,11 @@
    "date": "2026-12-17",
    "count": 6,
    "level": 1
+  },
+  {
+   "date": "2026-12-18",
+   "count": 0,
+   "level": 0
   }
  ]
 }
